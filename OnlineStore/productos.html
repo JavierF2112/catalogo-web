@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Store - Productos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <nav>
+        <div class="menu-navegacion" style="display: flex; justify-content: space-between; padding: 10px 20px; align-items: center;">
+            <div>
+                <a href="index.html" style="text-decoration: none; margin-right: 15px; font-weight: bold; color: #333;">Inicio</a>
+                <a href="productos.html" style="text-decoration: none; font-weight: bold; color: #28a745;">Productos</a>
+            </div>
+            <div class="carrito-contenedor">
+                <a href="#carrito-seccion" style="display: flex; align-items: center; gap: 8px; text-decoration: none;">
+                    <img src="imagenes/carrito compras.jpg" alt="Carrito de Compras" style="height: 40px; width: auto;">
+                    <span id="cuenta-carrito" style="font-weight: bold;">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <h1>Nuestros Productos</h1>
+    <p style="text-align: center; color: grey;">Explora nuestro catálogo completo.</p>
+
+
+    <div id="productos"></div>
+
+      <div id="carrito-seccion" class="seccion-carrito">
+        <h2>🛒 Mi Carrito de Compras</h2>
+        <ul id="lista-carrito"></ul>
+    </div>
+    
+    <script src="Fetch.js"></script>
+</body>
+</html>

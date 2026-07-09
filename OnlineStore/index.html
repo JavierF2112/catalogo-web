@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Store</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+   <header>
+        <nav>
+            <a href="index.html"><img src="imagenes/compra online.jpg" id="logo" alt="logo"></a>
+            <div class="carrito-contenedor">
+                <a href="#carrito-seccion">
+                    <img src="imagenes/carrito compras.jpg" alt="Carrito de Compras">
+                    <span id="cuenta-carrito">0</span>
+                </a>
+            </div>
+        </nav>
+        <h1> Online Store</h1>
+        <h2> Nuestros Productos</h2> 
+
+        <h3> Indumentaria</h3> 
+        <ul> 
+            <li class="Detalle">Zapatillas</li> 
+            <li> Pantalones </li> 
+            <li> Remeras / Buzos</li> 
+            <li> Camperas</li> 
+        </ul>
+        <h3> Joyería</h3> 
+        <ul> 
+            <li class="Detalle">Anillos / Pulseras</li> 
+            <li> Cadenas / Collares</li> 
+        </ul>
+            
+        <h3> Tecnología</h3>  
+        <ul> 
+            <li class="Detalle">HD / Memorias</li>
+            <li> Monitores</li> 
+        </ul>
+      
+           <div class="contenedor-buscador">
+           <input
+           type="text"
+           id="buscador"
+           placeholder="🔍 Buscar producto...">
+           </div>
+
+   
+      <p class="indicador-scroll-catalogo">Desliza hacia abajo para ver los Productos. ↓</p>
+    
+   </header>
+
+   <div id="loader">
+    ⏳ Cargando productos...
+   </div>
+
+   <div id="productos"></div>
+   
+   <div id="carrito-seccion" class="seccion-carrito">
+    <h2>Tu Carrito Detallado</h2>
+    <ul id="lista-carrito"></ul>
+    <div class="acciones-carrito">
+
+        <button id="btn-vaciar" onclick="vaciarCarrito()">
+            Vaciar carrito
+        </button>
+
+        <button id="btn-finalizar" onclick="window.location.href='checkout.html'">
+         Finalizar compra
+        </button>
+    </div>
+   </div>
+ 
+   <script src="Fetch.js"></script>
+
+   <footer>
+    <p> Creado por JF Sistemas.</p>
+   </footer>
+</body>
+</html>
